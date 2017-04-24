@@ -15,8 +15,8 @@ Installer:
 Compiling Installer: 
 
 Installer is compiled with Advanced bat to exe convertor Pro v2.91 with the below embeded files: 
-JavaUpdate.xml (task settings) 
-JavaUpdater.exe (update program)
+1. JavaUpdate.xml (task settings) 
+2. JavaUpdater.exe (update program)
 
 Update Program:
 
@@ -29,7 +29,7 @@ Update Program:
 
 Compiling update program: 
 Installer is compiled with Advanced bat to exe convertor Pro v2.91 with the below embeded files: 
-Ninite.exe (www.ninite.com installer for Java) 
-Ninite-Silent.exe (AutoIt script to run Ninite.exe silently) 
-ruleset.xml (Java security settings to allow WorldPay to open correctly) 
-rxtxserial.dll (dll extension to allow USB magnetic strip reader to input data directly into the virtual terminal)
+1. Ninite.exe (www.ninite.com installer for Java) 
+2. Ninite-Silent.exe (AutoIt script to run Ninite.exe silently) 
+3. ruleset.xml (Java security settings to allow WorldPay to open correctly) 
+4. rxtxserial.dll (dll extension to allow USB magnetic strip reader to input data directly into the virtual terminal)
